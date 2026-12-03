@@ -7,16 +7,16 @@ jobs:
   runs-on: ubuntu-latest
  steps:
   - name: Clonar repositorio
-   uses: actions/checkout@v4
+     uses: actions/checkout@v4
   - name: Ejecutar comandos Linux y validaciones básicas
-   run: |
-   echo "Iniciando CI..."
-   mkdir -p test-ci
-   cd test-ci
-   echo "Archivo creado desde pipeline CI" > archivo.txt
-   cat archivo.txt
-   echo "Verificando estructura del proyecto:"
-   ls -la ..
+     run: |
+     echo "Iniciando CI..."
+     mkdir -p test-ci
+     cd test-ci
+     echo "Archivo creado desde pipeline CI" > archivo.txt
+     cat archivo.txt
+     echo "Verificando estructura del proyecto:"
+     ls -la ..
 
   name: CI Pipeline
   on:
